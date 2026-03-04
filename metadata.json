@@ -1,0 +1,7 @@
+{
+  "name": "XTR TRADES",
+  "description": "A comprehensive trading journal application designed to help traders track their performance, analyze strategies, and visualize their progress with detailed graphs and a performance calendar, inspired by the Trade Zero platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
